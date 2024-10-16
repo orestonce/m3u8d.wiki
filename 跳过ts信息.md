@@ -36,5 +36,13 @@ https://github.com/orestonce/m3u8d/issues/49#issuecomment-2357205585
 ### 如果要表示 "视频结束"
 则可以使用 `99:00:00` 这样表示
 
+> [!NOTE]
+> 自 [v1.25.3](https://github.com/orestonce/m3u8d/releases/tag/v1.25.3) 开始，对位于裁剪边界的 TS 文件从“剔除”修改为“保留”。
+> 
+> 意味着与设置的时间码相关的 TS 文件一律会被保留并合并，不会有任何意外的内容丢失，只会出现比预定内容更长的片段，确保了裁剪内容的安全性。
+> 
+> 如需精确裁剪，请在合并后自行通过其它软件进行裁剪。
+
 参考信息：
-https://github.com/orestonce/m3u8d/issues/44#issuecomment-2338907602
+* https://github.com/orestonce/m3u8d/issues/44#issuecomment-2338907602
+* https://github.com/orestonce/m3u8d/issues/44#issuecomment-2413157555
